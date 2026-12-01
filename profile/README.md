@@ -31,7 +31,7 @@ Sui server non si lanciano comandi. Ogni versione di piattaforma e prodotti è p
 
 <img src="files/repository.svg" alt="Come si collegano i repository H-EALTH" width="100%">
 
-Le frecce piene sono ciò che facciamo noi, su GitHub o dal PC dell'amministratore; quella tratteggiata è ciò che il server scarica da solo.
+`infra` prepara il server. `platform` e i prodotti pubblicano le loro versioni; `fleet` sceglie quali vanno su ogni server, e il server le installa da solo.
 
 | Repository | Ruolo |
 |---|---|
