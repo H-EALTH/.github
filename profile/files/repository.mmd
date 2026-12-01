@@ -1,0 +1,24 @@
+flowchart LR
+    COM[product-template<br/>shared-workflows]
+
+    subgraph SW[Software]
+        PROD[Prodotti]
+        PLAT[platform<br/>con portal]:::primary
+    end
+
+    FLEET[fleet<br/>versioni per server]
+    R[(GHCR)]
+    INFRA[infra]
+
+    subgraph SRV[Server della struttura sanitaria]
+        FLUX[Flux]
+        RUN[Piattaforma<br/>e prodotti]:::accent
+    end
+
+    COM -- struttura e pipeline --> PROD
+    PROD -- pubblica --> R
+    PLAT -- pubblica --> R
+    FLEET -- pubblica --> R
+    INFRA -- prepara il server --> FLUX
+    R -. legge e scarica .-> FLUX
+    FLUX -- installa --> RUN
